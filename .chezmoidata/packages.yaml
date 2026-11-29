@@ -37,7 +37,7 @@ packages:
       - duti # Select default apps for documents and URL schemes on macOS
       # - ripgrep
       - r
-      - bat # cat alternative
+      # - bat # cat alternative
       - nvimpager
       - luarocks
       # - rust

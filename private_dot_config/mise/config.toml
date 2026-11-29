@@ -6,6 +6,7 @@ auto           = true
 check_duration = "1d"
 
 [tools]
+bat = "latest"
 fd                              = "latest"
 gh                              = "latest"
 java                            = "latest"
