@@ -28,7 +28,7 @@ packages:
       - sl
       # - terminal-notifier
       - wget
-      - zoxide
+      # - zoxide
       - jesseduffield/lazydocker/lazydocker
       - dockutil
       - thefuck
