@@ -42,6 +42,7 @@ end)
 
 require("wifi_audio")
 require("clamshell_sleep")
+require("btop_theme")
 
 -- Pause music when screen locks
 screenLockWatcher = hs.caffeinate.watcher.new(function(eventType)
