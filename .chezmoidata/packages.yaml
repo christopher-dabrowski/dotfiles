@@ -1,7 +1,6 @@
 packages:
   darwin:
-    taps:
-      - jesseduffield/lazydocker
+    taps: []
     brews:
       - git
       - gcc
@@ -29,7 +28,7 @@ packages:
       # - terminal-notifier
       - wget
       # - zoxide
-      - jesseduffield/lazydocker/lazydocker
+      - lazydocker
       - dockutil
       - thefuck
       - mas # Mac App Store command-line interface
