@@ -7,14 +7,22 @@
         "type": "current-working-dir",
         "rawValue": true,
         "metadata": {
-          "fishStyle": "true"
+          "fishStyle": "true",
+          "linkTo": "file"
         }
       },
       {
         "id": "1",
         "type": "model",
         "color": "cyan",
-        "rawValue": true
+        "rawValue": true,
+        "merge": "no-padding"
+      },
+      {
+        "id": "051d3a90-b1d3-45fe-bdd0-17686d68d524",
+        "type": "custom-text",
+        "customText": " ",
+        "merge": "no-padding"
       },
       {
         "id": "ae205a9a-d174-413d-ba7f-b7483dd0730b",
@@ -25,32 +33,70 @@
         "id": "3",
         "type": "context-length",
         "color": "brightBlack",
-        "rawValue": false
+        "rawValue": false,
+        "merge": "no-padding"
+      },
+      {
+        "id": "45eadc94-fccb-46cc-a589-9180d04259f3",
+        "type": "custom-text",
+        "customText": " (",
+        "merge": "no-padding"
       },
       {
         "id": "7",
         "type": "context-percentage",
         "color": "yellow",
-        "rawValue": true
+        "rawValue": true,
+        "merge": "no-padding"
+      },
+      {
+        "id": "bdb82fd9-f5a6-41df-ac30-a338546fe48e",
+        "type": "custom-text",
+        "customText": ")",
+        "merge": "no-padding"
       },
       {
         "id": "538a40ce-7b04-412e-9d00-1debdf2ed0e1",
         "type": "flex-separator"
       },
       {
+        "id": "b13e8eb6-945c-4af2-be2c-267cbaa6f182",
+        "type": "session-usage",
+        "merge": "no-padding",
+        "metadata": {
+          "display": "slider-only",
+          "hide": "no-data"
+        }
+      },
+      {
+        "id": "09248a09-bfce-4d19-a0f1-5be48de7a62b",
+        "type": "custom-text",
+        "customText": " ",
+        "merge": "no-padding",
+        "metadata": {
+          "hide": "merge-target-hidden"
+        }
+      },
+      {
+        "id": "d438e12c-748b-4008-a3a5-a6a2721338b8",
+        "type": "reset-timer",
+        "rawValue": true,
+        "metadata": {
+          "display": "time",
+          "hide": "no-data"
+        }
+      },
+      {
         "id": "e1e62a9d-5604-447c-93f2-c4ee9ce6cfe7",
         "type": "weekly-usage",
         "metadata": {
-          "display": "progress",
-          "cursor": "false"
+          "display": "progress-short"
         }
       }
     ],
     [],
     []
   ],
-  "flexMode": "full",
-  "compactThreshold": 60,
   "colorLevel": 3,
   "defaultPadding": " ",
   "defaultPaddingSide": "both",
