@@ -12,6 +12,14 @@
         }
       },
       {
+        "id": "d5783313-5b28-4469-b9c6-61f3032b5254",
+        "type": "git-branch",
+        "rawValue": false,
+        "metadata": {
+          "hide": "no-git"
+        }
+      },
+      {
         "id": "1",
         "type": "model",
         "color": "cyan",
