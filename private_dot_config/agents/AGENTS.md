@@ -9,6 +9,21 @@ exactly as they appear in the UI, e.g. "System Settings > Keyboard > Keyboard Sh
 - Prefer the current macOS naming (e.g. "System Settings", not "System Preferences").
 - Applies to CLI settings too: use the real English key/flag names, not translations.
 
+# Explaining terminal commands
+
+When you present a terminal command for the user to run (in a reply, not one you run yourself), always
+explain every flag and non-obvious argument in it, right after the command. The user should not have
+to ask what a flag does.
+
+- Cover short and long flags, flag values (e.g. `-9e`, `-T0`) and each stage of a pipeline
+  (`a | b | c`), including what each tool in the pipe does.
+- Use a list, one flag per line: the flag in backticks, then a short plain explanation of its effect.
+  Break combined short flags apart (e.g. `-cf` = `-c` + `-f`).
+- Also explain redirections (`>`, `2>&1`), `-` as stdin/stdout and other shell syntax that changes
+  behavior.
+- Skip only trivially obvious arguments (plain file or directory names). Explain when in doubt.
+- Mention flags with side effects or risk (deleting, overwriting, `--force`, `sudo`) explicitly.
+
 # Saving tasks
 
 The user keeps tasks in the relevant Obsidian notes, not in Google Calendar. When asked to save a
