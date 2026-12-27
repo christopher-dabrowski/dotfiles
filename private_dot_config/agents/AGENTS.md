@@ -29,3 +29,4 @@ to ask what a flag does.
 The user keeps tasks in the relevant Obsidian notes, not in Google Calendar. When asked to save a
 task or reminder, write it to the appropriate Obsidian note. Do not create Google Calendar events
 for tasks, and do not offer Google Calendar as an option.
+NEVER change Obsidian files without the user's explicit instruction. If you are unsure, ask first.
